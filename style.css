@@ -1,0 +1,80 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  text-align: center;
+  margin: 0;
+  padding: 40px;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.product {
+  background: white;
+  padding: 15px 20px;
+  margin: 10px auto;
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-3px);
+}
+
+button {
+  background: #ff6b81;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4757;
+}
+
+#cartList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#cartList li {
+  background: white;
+  margin: 8px auto;
+  padding: 10px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#total {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#discountMessage {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #2ed573;
+  font-weight: bold;
+}
+
+button:last-of-type {
+  margin-top: 15px;
+  background: #57606f;
+}
+
+button:last-of-type:hover {
+  background: #2f3542;
+}
